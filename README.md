@@ -27,7 +27,7 @@
   <a href="mailto:vaishaldsouza@email.com">
     <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
-  <a href="https://github.com/vaishaldsouza" target="_blank">
+  <a href="https://github.com/vaishaldsza" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
   <a href="https://www.buymeacoffee.com/vaishaldsouza" target="_blank">
@@ -41,9 +41,9 @@
 <div align="center">
 
   <!-- Stats Badges -->
-  <img src="https://komarev.com/ghpvc/?username=vaishaldsouza&color=9F7AEA&style=flat-square" alt="Profile Views"/>
-  <img src="https://img.shields.io/github/followers/vaishaldsouza?color=9F7AEA&style=flat-square" alt="Followers"/>
-  <img src="https://img.shields.io/github/stars/vaishaldsouza?color=9F7AEA&style=flat-square" alt="Stars"/>
+  <img src="https://komarev.com/ghpvc/?username=vaishaldsza&color=9F7AEA&style=flat-square" alt="Profile Views"/>
+  <img src="https://img.shields.io/github/followers/vaishaldsza?color=9F7AEA&style=flat-square" alt="Followers"/>
+  <img src="https://img.shields.io/github/stars/vaishaldsza?color=9F7AEA&style=flat-square" alt="Stars"/>
   
 </div>
 
@@ -83,8 +83,6 @@ I thrive on transforming complex challenges into elegant solutions through clean
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
 ### 🌐 Frontend
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
@@ -135,7 +133,7 @@ I thrive on transforming complex challenges into elegant solutions through clean
 
 <div align="center">
 
-  <img src="https://streak-stats.demolab.com?user=vaishaldsouza&theme=radical&hide_border=true&background=0D1117&stroke=9F7AEA&ring=9F7AEA&fire=FFB86C&currStreakNum=C8D8E4&currStreakLabel=C8D8E4&sideNums=C8D8E4&sideLabels=C8D8E4&dates=C8D8E4" alt="GitHub Streak"/>
+  <img src="https://streak-stats.demolab.com?user=vaishaldsza&theme=radical&hide_border=true&background=0D1117&stroke=9F7AEA&ring=9F7AEA&fire=FFB86C&currStreakNum=C8D8E4&currStreakLabel=C8D8E4&sideNums=C8D8E4&sideLabels=C8D8E4&dates=C8D8E4" alt="GitHub Streak"/>
 
 </div>
 
@@ -149,7 +147,7 @@ I thrive on transforming complex challenges into elegant solutions through clean
 
 <div align="center">
 
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vaishaldsouza&theme=react-dark&hide_border=true&bg_color=0D1117&color=9F7AEA&line=9F7AEA&point=FFB86C" alt="Contribution Graph"/>
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=vaishaldsza&theme=react-dark&hide_border=true&bg_color=0D1117&color=9F7AEA&line=9F7AEA&point=FFB86C" alt="Contribution Graph"/>
 
 </div>
 
@@ -173,8 +171,8 @@ I thrive on transforming complex challenges into elegant solutions through clean
 
 ## 🏙️ 3D Contribution City
 
-<a href="https://www.githubcity.com/u/vaishaldsouza" target="_blank">
-  <img src="profile-3d-contrib/profile-night-view.svg" alt="3D GitHub City" width="100%" />
+<a href="https://www.thegitcity.com/?user=vaishaldsza" target="_blank">
+  <img src="https://www.thegitcity.com/opengraph-image" alt="3D GitHub City" width="100%" />
 </a>
 
 </div>
@@ -208,10 +206,10 @@ I thrive on transforming complex challenges into elegant solutions through clean
   <a href="https://linkedin.com/in/vaishal-d-souza-12b34a298" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="https://github.com/vaishaldsouza" target="_blank">
+  <a href="https://github.com/vaishaldsza" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
-  <a href="https://github.com/vaishaldsouza" target="_blank">
+  <a href="https://github.com/vaishaldsza" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-9F7AEA?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio"/>
   </a>
   <a href="https://www.buymeacoffee.com/vaishaldsouza" target="_blank">
